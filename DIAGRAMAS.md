@@ -12,8 +12,7 @@ Representa la interacción entre los usuarios y las funciones principales del si
 ##  Diagrama de Clases
 Muestra la estructura del sistema, las clases y sus relaciones.
 
-![DiagClase](https://github.com/user-attachments/assets/ddee85ad-b307-4b8b-9dc1-6977b7056bf3)
-
+<img width="1234" height="1129" alt="DiagramaClasesBoletoss" src="https://github.com/user-attachments/assets/f0ca1f42-6c5a-482a-9a17-7e829366f962" />
 ---
 
 ##  Diagrama de Flujo
