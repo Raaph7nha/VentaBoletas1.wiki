@@ -13,4 +13,4 @@
 | **Descripción** | Como usuario, quiero visualizar los eventos disponibles con su fecha, nombre y cantidad de boletas por zona, para seleccionar y reservar entradas fácilmente. |
 | **Validación** | • Muestra nombre del evento.<br>• Muestra fecha del evento.<br>• Muestra disponibilidad de boletas por zona.<br>• Permite acceder a la reserva de boletas. |
 | **Observaciones** | • Debe actualizar disponibilidad en tiempo real. |
-| **Nota** | Elaboración propia. |
+| **Autor** | @Karen |
