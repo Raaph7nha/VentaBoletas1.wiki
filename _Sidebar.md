@@ -1,9 +1,9 @@
-Diseño
+# Sistema de Gestión de Eventos
 
-[PROTOTIPO](PROTOTIPO)
+##  Análisis
+- [Requerimientos](REQUERIMIENTOS)
+- [Historias de Usuario](HISTORIAS-DE-USUARIO)
 
-[REQUERIMIENTOS](REQUERIMIENTOS)
-
-[DIAGRAMAS](DIAGRAMAS)
-
-[HISTORIAS DE USUARIO](HISTORIAS-DE-USUARIO)
+##  Diseño
+- [Prototipo](PROTOTIPO)
+- [Diagramas](DIAGRAMAS)
