@@ -8,8 +8,7 @@
 - [Historias de Usuario](HISTORIAS-DE-USUARIO)
 
 # Diseño UML de la solución
-- [Diseño UML de la solución](DIAGRAMAS) 
-
+- [Diagrama De Clases](DIAGRAMAS) 
 #  Diseño
 - [Prototipo](PROTOTIPO)
 
