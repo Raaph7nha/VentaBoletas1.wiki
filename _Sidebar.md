@@ -5,4 +5,4 @@
 
 ##  Diseño
 - [Prototipo](PROTOTIPO)
-- [Diagramas](DIAGRAMAS)
+- [Diseño UML de la solución](DIAGRAMAS)
