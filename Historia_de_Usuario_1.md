@@ -14,4 +14,4 @@
 | **Validación** | • El sistema permite ingresar hora, nombre, fecha, lugar y patrocinador.<br>• Permite registrar el número total de boletas.<br>• Permite asignar boletas por zona (A, B y C).<br>• La suma de boletas por zona debe coincidir con el total registrado.<br>• El evento se guarda correctamente en el sistema. |
 | **Mockups**| ![Eventos](https://i.ibb.co/8LG1fTCN/Captura-de-pantalla-12-2-2026-102427.jpg) |
 | **Observaciones** | • Validar que no se permitan valores negativos.<br>• Validar que la fecha no sea anterior a la actual. |
-| **Nota** | Elaboración propia. |
+| **Autor** | @Rafael |
