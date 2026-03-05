@@ -12,6 +12,6 @@
 | **Programador responsable** | Karen Ríos |
 | **Descripción** | Como usuario, quiero consultar mis compras realizadas para visualizar información detallada y controlar el estado de mis boletas. |
 | **Validación** | • Muestra nombre del evento.<br>• Muestra número de boletas compradas.<br>• Muestra zona o ubicación.<br>• Muestra valor a pagar.<br>• Muestra estado (reservada, pagada o cancelada).<br>• Muestra fecha del evento.<br>• Las compras se ordenan por fecha más reciente. |
-| **Mockups** | (https://i.ibb.co/NnZ4gBGX/Captura-de-pantalla-12-2-2026-103239.jpg) |
+| **Mockups** | ![Estado compra](https://i.ibb.co/NnZ4gBGX/Captura-de-pantalla-12-2-2026-103239.jpg) |
 | **Observaciones** | • Requiere asociación correcta de compras al usuario. |
 | **Autor** | @Karen |
