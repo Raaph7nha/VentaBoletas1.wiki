@@ -6,4 +6,4 @@ Diseño
 
 [DIAGRAMAS](DIAGRAMAS)
 
-[historiaUSuario] (historiaUSuario)
+[HISTORIA_USUARIO] (historiaUSuario)
