@@ -1,8 +1,3 @@
-# Diagramas del Sistema
-
----
-
----
 
 ##  Diagrama de Clases
 Muestra la estructura del sistema, las clases y sus relaciones.
