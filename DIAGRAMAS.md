@@ -2,11 +2,6 @@
 
 ---
 
-##  Diagrama de Casos de Uso
-Representa la interacción entre los usuarios y las funciones principales del sistema.
-
-![CasoUso](https://github.com/user-attachments/assets/9713551a-7a04-4166-a200-b4fdf024b3c1)
-
 ---
 
 ##  Diagrama de Clases
