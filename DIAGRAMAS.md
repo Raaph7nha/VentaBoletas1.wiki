@@ -1,5 +1,4 @@
 
-##  Diagrama de Clases
 ---
  ```mermaid
 classDiagram
@@ -105,7 +104,7 @@ GestorDatos --> Evento
 GestorDatos --> Compra
 ```
 ----
-# Diagrama
+##  Diagrama de Clases
 --
 
 <img width="1234" height="1129" alt="DiagramaClasesBoletoss" src="https://github.com/user-attachments/assets/f0ca1f42-6c5a-482a-9a17-7e829366f962" />
