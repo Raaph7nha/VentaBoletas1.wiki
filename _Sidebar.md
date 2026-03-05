@@ -1,10 +1,10 @@
 
-##  Análisis
+#  Análisis
 - [Requerimientos](REQUERIMIENTOS)
 - [Historias de Usuario](HISTORIAS-DE-USUARIO)
 
-##  Diseño
+#  Diseño
 - [Prototipo](PROTOTIPO)
 
-## Diseño UML de la solución
+# Diseño UML de la solución
 - [Diseño UML de la solución](DIAGRAMAS)
