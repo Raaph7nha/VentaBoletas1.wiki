@@ -14,4 +14,4 @@
 | **Validación** | • El usuario ingresa número de identificación.<br>• El usuario ingresa número de comprobante.<br>• El sistema valida que el valor pagado coincida con la compra.<br>• Si coincide, las boletas cambian a estado "pagadas".<br>• Si no coincide, el sistema muestra mensaje de error. |
 | **Mockups** | ![Reservar compra](https://i.ibb.co/vCg1M9w7/Captura-de-pantalla-12-2-2026-102859.jpg) |
 | **Observaciones** | • Validar coherencia entre valor pagado y valor registrado. |
-| **Nota** | Elaboración propia. |
+| **Autor** | @Rafael |
