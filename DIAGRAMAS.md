@@ -7,6 +7,7 @@ classDiagram
 %% =====================
 %% PAQUETE MODELOS
 %% =====================
+namespace modelos {
 
 class Evento {
   - idEvento : int
@@ -59,9 +60,12 @@ class EstadoPago {
   CANCELADO
 }
 
+}
+
 %% =====================
 %% PAQUETE DATOS
 %% =====================
+namespace datos {
 
 class GestorDatos {
   + guardarEvento()
@@ -71,9 +75,12 @@ class GestorDatos {
   + buscarEvento()
 }
 
+}
+
 %% =====================
 %% PAQUETE VENTANAS
 %% =====================
+namespace ventanas {
 
 class VentanaPrincipal
 class PanelCrearEvento
@@ -81,28 +88,25 @@ class PanelListaEventos
 class PanelMapaAsientos
 class PanelHistorial
 
+}
+
 %% =====================
-%% RELACIONES
+%% RELACIONES ENTRE PAQUETES
 %% =====================
 
-Evento "1" --> "0..*" Asiento : contiene
-Evento "1" --> "0..*" Compra : genera
-Compra --> MetodoPago
-Compra --> EstadoPago
-Asiento --> EstadoAsiento
+modelos.Evento "1" --> "0..*" modelos.Asiento
+modelos.Evento "1" --> "0..*" modelos.Compra
+modelos.Compra --> modelos.MetodoPago
+modelos.Compra --> modelos.EstadoPago
+modelos.Asiento --> modelos.EstadoAsiento
 
-VentanaPrincipal --> PanelCrearEvento
-VentanaPrincipal --> PanelListaEventos
-VentanaPrincipal --> PanelMapaAsientos
-VentanaPrincipal --> PanelHistorial
+ventanas.PanelCrearEvento --> modelos.Evento
+ventanas.PanelListaEventos --> modelos.Evento
+ventanas.PanelMapaAsientos --> modelos.Asiento
+ventanas.PanelHistorial --> modelos.Compra
 
-PanelCrearEvento --> Evento
-PanelListaEventos --> Evento
-PanelMapaAsientos --> Asiento
-PanelHistorial --> Compra
-
-GestorDatos --> Evento
-GestorDatos --> Compra
+datos.GestorDatos --> modelos.Evento
+datos.GestorDatos --> modelos.Compra
 ```
 ----
 # Diagrama
