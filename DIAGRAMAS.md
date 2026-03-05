@@ -10,9 +10,3 @@ Muestra la estructura del sistema, las clases y sus relaciones.
 <img width="1234" height="1129" alt="DiagramaClasesBoletoss" src="https://github.com/user-attachments/assets/f0ca1f42-6c5a-482a-9a17-7e829366f962" />
 ---
 
-##  Diagrama de Flujo
-Describe el flujo del proceso principal dentro del sistema.
-
-![DiagFlujo](https://github.com/user-attachments/assets/a8669834-661c-47e1-a3e8-ef9d5e7ea9e7)
-
----
