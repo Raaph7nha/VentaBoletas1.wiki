@@ -5,6 +5,10 @@ Muestra la estructura del sistema, las clases y sus relaciones.
 ```mermaid
 classDiagram
 
+%% =====================
+%% PAQUETE MODELOS
+%% =====================
+
 class Evento {
   - idEvento : int
   - nombre : String
@@ -13,49 +17,93 @@ class Evento {
   - lugar : String
   - patrocinador : String
   + crearEvento()
-  + consultarDisponibilidad()
+  + obtenerDisponibilidad()
 }
 
-class Zona {
-  - idZona : int
-  - nombreZona : String
-  - capacidad : int
-  - precio : double
-  + actualizarDisponibilidad()
-}
-
-class Usuario {
-  - idUsuario : int
-  - nombre : String
-  - identificacion : String
-  - rol : String
-  + realizarCompra()
-  + consultarCompras()
+class Asiento {
+  - idAsiento : int
+  - zona : String
+  - estado : EstadoAsiento
+  + cambiarEstado()
 }
 
 class Compra {
   - idCompra : int
   - fechaCompra : Date
   - cantidadBoletas : int
-  - estado : String
   - valorTotal : double
+  - metodoPago : MetodoPago
+  - estadoPago : EstadoPago
   + calcularTotal()
-  + cambiarEstado()
+  + confirmarPago()
+  + cancelarCompra()
 }
 
-class Pago {
-  - idPago : int
-  - metodoPago : String
-  - numeroComprobante : String
-  - fechaPago : Date
-  + validarPago()
+class MetodoPago {
+  <<enumeration>>
+  CREDITO
+  DEBITO
+  PSE
 }
 
-Evento "1" --> "1..*" Zona : contiene
+class EstadoAsiento {
+  <<enumeration>>
+  DISPONIBLE
+  RESERVADO
+  PAGADO
+}
+
+class EstadoPago {
+  <<enumeration>>
+  RESERVADO
+  PAGADO
+  CANCELADO
+}
+
+%% =====================
+%% PAQUETE DATOS
+%% =====================
+
+class GestorDatos {
+  + guardarEvento()
+  + guardarCompra()
+  + actualizarEstado()
+  + listarEventos()
+  + buscarEvento()
+}
+
+%% =====================
+%% PAQUETE VENTANAS
+%% =====================
+
+class VentanaPrincipal
+class PanelCrearEvento
+class PanelListaEventos
+class PanelMapaAsientos
+class PanelHistorial
+
+%% =====================
+%% RELACIONES
+%% =====================
+
+Evento "1" --> "0..*" Asiento : contiene
 Evento "1" --> "0..*" Compra : genera
-Usuario "1" --> "0..*" Compra : realiza
-Compra "1" --> "1" Pago : registra
-Compra "1" --> "1" Zona : corresponde
+Compra --> MetodoPago
+Compra --> EstadoPago
+Asiento --> EstadoAsiento
+
+VentanaPrincipal --> PanelCrearEvento
+VentanaPrincipal --> PanelListaEventos
+VentanaPrincipal --> PanelMapaAsientos
+VentanaPrincipal --> PanelHistorial
+
+PanelCrearEvento --> Evento
+PanelListaEventos --> Evento
+PanelMapaAsientos --> Asiento
+PanelHistorial --> Compra
+
+GestorDatos --> Evento
+GestorDatos --> Compra
 ```
 ----
 <img width="1234" height="1129" alt="DiagramaClasesBoletoss" src="https://github.com/user-attachments/assets/f0ca1f42-6c5a-482a-9a17-7e829366f962" />
