@@ -14,4 +14,5 @@
 
 
 # Versión anterior
+- [Diagrama De Clases Versión1](DIAGRAMA-ANTERIOR)
 
