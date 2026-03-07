@@ -14,5 +14,5 @@
 
 
 # Versión anterior
-- [Diagrama De Clases](DIAGRAMA-DE-CLASES-VERSION1)
+- [Diagrama De Clases](DIAGRAMA-DE-CLASES)
 - [Diagrama De Casos De Uso](DIAGRAMA-DE-CASOS-DE-USO)
